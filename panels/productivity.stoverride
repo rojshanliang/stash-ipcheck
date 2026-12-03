@@ -1,0 +1,164 @@
+{
+  "name": "IPCheck 连通性 - 效率工具",
+  "desc": "检测 IPCheck.ing 的站点图标地址，仅反映 HTTP 连通性。请避免同时启用含重复站点的分类。",
+  "tiles": [
+    {
+      "name": "ipcheck-notion",
+      "title": "Notion",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/notion.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.notion.so/front-static/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/notion.png\"}"
+    },
+    {
+      "name": "ipcheck-slack",
+      "title": "Slack",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/slack.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://slack.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/slack.png\"}"
+    },
+    {
+      "name": "ipcheck-zoom",
+      "title": "Zoom",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/zoom.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://zoom.us/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/zoom.png\"}"
+    },
+    {
+      "name": "ipcheck-figma",
+      "title": "Figma",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/figma.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://static.figma.com/app/icon/2/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/figma.png\"}"
+    },
+    {
+      "name": "ipcheck-trello",
+      "title": "Trello",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/trello.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://trello.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/trello.png\"}"
+    },
+    {
+      "name": "ipcheck-asana",
+      "title": "Asana",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/asana.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://asana.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/asana.png\"}"
+    },
+    {
+      "name": "ipcheck-dropbox",
+      "title": "Dropbox",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/dropbox.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://cfl.dropboxstatic.com/static/metaserver/static/images/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/dropbox.png\"}"
+    },
+    {
+      "name": "ipcheck-canva",
+      "title": "Canva",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/canva.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.canva.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/canva.png\"}"
+    },
+    {
+      "name": "ipcheck-miro",
+      "title": "Miro",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/miro.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://miro.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/miro.png\"}"
+    },
+    {
+      "name": "ipcheck-airtable",
+      "title": "Airtable",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/airtable.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://airtable.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/airtable.png\"}"
+    },
+    {
+      "name": "ipcheck-linear",
+      "title": "Linear",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/linear.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://linear.app/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/linear.png\"}"
+    },
+    {
+      "name": "ipcheck-clickup",
+      "title": "ClickUp",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/clickup.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://clickup.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/clickup.png\"}"
+    }
+  ],
+  "script-providers": {
+    "ipcheck-notion": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-slack": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-zoom": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-figma": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-trello": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-asana": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-dropbox": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-canva": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-miro": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-airtable": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-linear": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-clickup": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "name": "IPCheck 连通性 - 科索沃",
+  "desc": "检测 IPCheck.ing 的站点图标地址，仅反映 HTTP 连通性。请避免同时启用含重复站点的分类。",
+  "tiles": [
+    {
+      "name": "ipcheck-ekosova",
+      "title": "e-Kosova",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/ekosova.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://ekosova.rks-gov.net/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/ekosova.png\"}"
+    },
+    {
+      "name": "ipcheck-atk-ks",
+      "title": "ATK",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/atk-ks.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.atk-ks.org/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/atk-ks.png\"}"
+    },
+    {
+      "name": "ipcheck-kosovajob",
+      "title": "KosovaJob",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/kosovajob.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://kosovajob.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/kosovajob.png\"}"
+    },
+    {
+      "name": "ipcheck-gjirafamall",
+      "title": "GjirafaMall",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/gjirafamall.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://gjirafamall.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/gjirafamall.png\"}"
+    },
+    {
+      "name": "ipcheck-kallxo",
+      "title": "Kallxo",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/kallxo.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://kallxo.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/kallxo.png\"}"
+    },
+    {
+      "name": "ipcheck-rtk",
+      "title": "RTK",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/rtk.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.rtklive.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/rtk.png\"}"
+    },
+    {
+      "name": "ipcheck-ipko",
+      "title": "IPKO",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/ipko.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.ipko.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/ipko.png\"}"
+    },
+    {
+      "name": "ipcheck-vala",
+      "title": "Vala",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/vala.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.kosovotelecom.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/vala.png\"}"
+    },
+    {
+      "name": "ipcheck-artmotion",
+      "title": "ArtMotion",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/artmotion.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://artmotion.net/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/artmotion.png\"}"
+    },
+    {
+      "name": "ipcheck-procredit-ks",
+      "title": "ProCredit Bank",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/procredit-ks.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.procreditbank-kos.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/procredit-ks.png\"}"
+    },
+    {
+      "name": "ipcheck-raiffeisen-ks",
+      "title": "Raiffeisen Bank",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/raiffeisen-ks.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.raiffeisen-kosovo.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/raiffeisen-ks.png\"}"
+    },
+    {
+      "name": "ipcheck-gjirafa",
+      "title": "Gjirafa",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/gjirafa.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://gjirafa.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/gjirafa.png\"}"
+    },
+    {
+      "name": "ipcheck-wolt",
+      "title": "Wolt",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/wolt.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://wolt-com-static-assets.wolt.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/wolt.png\"}"
+    },
+    {
+      "name": "ipcheck-merrjep-xk",
+      "title": "MerrJep",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/merrjep-xk.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.merrjep.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/merrjep-xk.png\"}"
+    },
+    {
+      "name": "ipcheck-keds",
+      "title": "KEDS",
+      "content": "等待检测",
+      "icon": "https://ipcheck.ing/favicons/keds.png",
+      "backgroundColor": "#8E8E93",
+      "collapsed": true,
+      "interval": 600,
+      "argument": "{\"url\":\"https://www.keds-energy.com/favicon.ico\",\"icon\":\"https://ipcheck.ing/favicons/keds.png\"}"
+    }
+  ],
+  "script-providers": {
+    "ipcheck-ekosova": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-atk-ks": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-kosovajob": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-gjirafamall": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-kallxo": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-rtk": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-ipko": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-vala": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-artmotion": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-procredit-ks": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-raiffeisen-ks": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-gjirafa": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-wolt": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-merrjep-xk": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    },
+    "ipcheck-keds": {
+      "payload": "// 检测 IPCheck.ing 使用的站点图标地址；仅表示该 URL 的 HTTP 响应。\n(function () {\n  var options;\n  try { options = JSON.parse($argument); }\n  catch (e) { $done({content: \"配置错误\", backgroundColor: \"#8E8E93\"}); return; }\n  var start = Date.now();\n  $httpClient.get({url: options.url, timeout: 8, \"binary-mode\": true, \"auto-cookie\": false}, function (error, response) {\n    if (error || !response) {\n      $done({icon: options.icon, content: \"连接失败或超时\", backgroundColor: \"#B85C5C\"});\n      return;\n    }\n    var status = response.status || response.statusCode || 0;\n    var ms = Date.now() - start;\n    var good = status >= 200 && status < 300;\n    $done({icon: options.icon, content: good ? \"可访问 · \" + ms + \" ms\" : \"HTTP \" + status + \" · \" + ms + \" ms\", backgroundColor: good ? \"#789879\" : \"#B98648\"});\n  });\n})();\n"
+    }
+  }
+}
